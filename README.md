@@ -4,7 +4,9 @@
 
 Learn by Doing is a proposed learning companion for people working across unfamiliar fields. It connects lessons from everyday AI conversations, books, and self-directed study. Learners can revisit a concept, recall it in their own words, and try it in a different setting.
 
-**Status** · Public design stage. No application, installer, or background service has been released. The project license is pending.
+**Status** · Public design stage. No application, installer, or background service has been released. [MIT License](LICENSE).
+
+[产品文档与当前决策](docs/PRODUCT.md) · [示例卡片 · MIT 允许商业使用吗？](docs/examples/mit.md) · [维护约定](AGENTS.md)
 
 ## 一张卡片如何变成一节课
 
