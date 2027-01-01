@@ -1,0 +1,25 @@
+# Keep personal learning material and local state out of the public repo.
+/private/
+/user-data/
+/imports/
+/exports/
+/transcripts/
+/library/
+*.epub
+*.pdf
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.jsonl
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
